@@ -1,0 +1,88 @@
+{
+  "name": "Sakshi Jain",
+  "role": "Software Engineer, Full Stack Developer",
+  "summary": "Software Engineer & Full-Stack Developer specializing in OOP, Next.js, and AI Integration. Turning complex backend logic into elegant, high-performance web applications.",
+  "contact": {
+    "email": "srjain067@gmail.com",
+    "phone": "+91 9324265763",
+    "linkedin": "https://www.linkedin.com/in/sakshi-jain-340729243/",
+    "github": "https://github.com/srjainongithub"
+  },
+  "skills": {
+    "Programming Languages": ["Java", "JavaScript", "TypeScript", "Python"],
+    "Web Development": ["HTML5", "CSS3", "ReactJS", "Next.js 15", "ExpressJS", "NodeJS", "TailwindCSS"],
+    "Databases": ["SQL", "PL/SQL", "PostgreSQL", "Neon DB", "MongoDB"],
+    "AI & Backend Tools": ["LangChain", "FAISS", "Google Gemini", "JWT", "Streamlit", "Git"],
+    "Platforms & Tools": ["VS Code", "NetBeans", "IntelliJ IDEA", "Eclipse"]
+  },
+  "education": [
+    { "degree": "Master of Computer Application (MCA)", "institution": "Thakur Institute of Management Studies, Career Development & Research, Mumbai (University of Mumbai)", "period": "Aug 2024 – June 2026", "type": "Post Graduation", "score": "CGPA: 8.73 (Till 3 SEM)" },
+    { "degree": "Bachelor of Science in Information Technology (BSc-IT)", "institution": "Ghanshyamdas Saraf College of Arts & Commerce (University of Mumbai)", "period": "2021 – June 2024", "type": "Graduation", "score": "CGPA: 6.7" },
+    { "degree": "Higher Secondary Certificate (HSC)", "institution": "Prahladrai Dalmia Lions College of Commerce & Economics (Maharashtra Board)", "period": "Feb 2021", "type": "HSC", "score": "84.83%" },
+    { "degree": "Secondary School Certificate (SSC)", "institution": "Swami Vivekananda High School (Maharashtra Board)", "period": "Mar 2019", "type": "SSC", "score": "71.80%" }
+  ],
+  "certifications": [
+    { "title": "Foundation C# With Microsoft", "issuer": "freeCodeCamp", "icon": "💻" },
+    { "title": "AINCAT 2025", "issuer": "Naukri Campus", "icon": "🎯" },
+    { "title": "Cyber Security Workshop", "issuer": "Encryptecl Cyberguard", "icon": "🛡️" },
+    { "title": "AWS Certificate", "issuer": "Udemy", "icon": "☁️" },
+    { "title": "Programming in Java", "issuer": "NPTL", "icon": "☕" }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Task Management Dashboard with JWT Authentication",
+      "description": "A secure full-stack task management platform with profile management and optimized user workflows.",
+      "features": [
+        "Implemented JWT-based login system with bcrypt password hashing and token validation middleware",
+        "Developed task CRUD functionality with real-time search and status filtering",
+        "Integrated Neon PostgreSQL database and scalable API architecture using Next.js API Routes"
+      ],
+      "tech": ["Next.js 15", "TypeScript", "PostgreSQL", "Neon DB", "TailwindCSS", "JWT"],
+      "featured": true,
+      "category": "Full Stack Application",
+      "color": "#2563EB"
+    },
+    {
+      "id": 2,
+      "title": "AI Medical Chatbot",
+      "description": "A ChatGPT-style medical assistant using open-source LLMs and Google Gemini with PDF-based knowledge retrieval.",
+      "features": [
+        "Integrated PDF-based knowledge retrieval using LangChain, FAISS, and Sentence-Transformers",
+        "Designed interactive UI in Streamlit with real-time semantic search",
+        "Controlled response generation for accurate medical context"
+      ],
+      "tech": ["Python", "Streamlit", "LangChain", "Google Gemini", "FAISS"],
+      "featured": true,
+      "category": "AI Application",
+      "color": "#7C3AED"
+    },
+    {
+      "id": 3,
+      "title": "Weather App",
+      "description": "A responsive weather web app featuring city-based search, live updates, and dynamic visuals.",
+      "features": [
+        "Built using React JS with real-time data fetched from OpenWeatherMap API",
+        "Enabled dynamic weather visuals with clean, user-friendly UI/UX"
+      ],
+      "tech": ["React JS", "JavaScript", "HTML5", "CSS", "OpenWeatherMap API"],
+      "featured": false,
+      "category": "Web Application",
+      "color": "#059669"
+    },
+    {
+      "id": 4,
+      "title": "Automated Teller Machine (ATM) Simulator",
+      "description": "Simulates real ATM functionalities with a complete core banking interface and secure data handling.",
+      "features": [
+        "Account creation and secure PIN change functionality",
+        "Real-time deposit, withdrawal, and balance check logic",
+        "Mini statement generation using JDBC database connection"
+      ],
+      "tech": ["Java", "Java Swing", "JDBC", "SQL"],
+      "featured": false,
+      "category": "Desktop Application",
+      "color": "#0891B2"
+    }
+  ]
+}
